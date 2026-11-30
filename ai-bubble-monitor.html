@@ -55,7 +55,7 @@
 <body>
 <div class="wrap">
   <h1>AI 泡沫壓力監控儀表板</h1>
-  <div class="sub">更新時間：2026-11-27 22:23　·　資料源：FRED / multpl / yfinance（免金鑰）</div>
+  <div class="sub">更新時間：2026-11-30 22:06　·　資料源：FRED / multpl / yfinance（免金鑰）</div>
 
   <div class="guide">
     <h3>這張表在看什麼？怎麼讀？</h3>
@@ -87,14 +87,14 @@
   
   <div class="hero">
     <div>
-      <div class="score" style="color:#c0392b">81<small>/100</small></div>
+      <div class="score" style="color:#c0392b">80<small>/100</small></div>
       <div class="band" style="color:#c0392b">極端壓力 / Peak</div>
     </div>
     <div class="counts">
-      <div class="cnt"><div class="n" style="color:var(--red)">5</div><div class="l">紅燈</div></div>
+      <div class="cnt"><div class="n" style="color:var(--red)">6</div><div class="l">紅燈</div></div>
       <div class="cnt"><div class="n" style="color:var(--yellow)">2</div><div class="l">黃燈</div></div>
-      <div class="cnt"><div class="n" style="color:var(--green)">0</div><div class="l">綠燈</div></div>
-      <div class="cnt"><div class="n" style="color:var(--gray)">4</div><div class="l">待更</div></div>
+      <div class="cnt"><div class="n" style="color:var(--green)">1</div><div class="l">綠燈</div></div>
+      <div class="cnt"><div class="n" style="color:var(--gray)">2</div><div class="l">待更</div></div>
     </div>
   </div>
 
@@ -145,14 +145,14 @@
     <div class="sig">
       <span class="dot" style="background:var(--yellow)"></span>
       <span class="lbl">投資級利差 (IG OAS)</span>
-      <span class="val">0.98%</span>
-      <span class="note">3M 走闊 +0.19%</span>
+      <span class="val">0.99%</span>
+      <span class="note">3M 走闊 +0.18%</span>
     </div>
     
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">高收益利差 (HY OAS)</span>
-      <span class="val">3.72%</span>
+      <span class="val">3.77%</span>
       <span class="note">3M 走闊 +1.12%（信用裂縫）</span>
     </div>
     
@@ -164,15 +164,15 @@
       <span class="gweight">權重 20%</span>
       
       <span class="gscore" style="color:var(--red)">
-        組壓力 75
+        組壓力 100
       </span>
     </div>
     
     <div class="sig">
-      <span class="dot" style="background:var(--yellow)"></span>
+      <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">SOFR 季底跳升</span>
-      <span class="val">3.95%</span>
-      <span class="note">較均值 +3bp</span>
+      <span class="val">3.98%</span>
+      <span class="note">較 20 日均值跳升 +6bp（融資緊張）</span>
     </div>
     
     <div class="sig">
@@ -197,22 +197,22 @@
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">QQQ 那斯達克100</span>
-      <span class="val">633.9</span>
-      <span class="note">633.9 跌破年線 682.5</span>
+      <span class="val">651.0</span>
+      <span class="note">651.0 跌破年線 682.7</span>
     </div>
     
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">NVDA 輝達</span>
-      <span class="val">149.3</span>
-      <span class="note">149.3 跌破年線 202.6</span>
+      <span class="val">150.5</span>
+      <span class="note">150.5 跌破年線 202.4</span>
     </div>
     
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">TSM 台積電ADR</span>
-      <span class="val">342.3</span>
-      <span class="note">342.3 跌破年線 402.2</span>
+      <span class="val">353.3</span>
+      <span class="note">353.3 跌破年線 402.1</span>
     </div>
     
   </div>
@@ -222,22 +222,22 @@
       <h2>資本支出叛變</h2>
       <span class="gweight">權重 10%</span>
       <span class="manual-tag">手動季更</span>
-      <span class="gscore" style="color:var(--gray)">
-        待更新
+      <span class="gscore" style="color:var(--green)">
+        組壓力 25
       </span>
     </div>
     
     <div class="sig">
-      <span class="dot" style="background:var(--gray)"></span>
+      <span class="dot" style="background:var(--yellow)"></span>
       <span class="lbl">MSFT/META capex 叛變</span>
-      <span class="val">待季更</span>
+      <span class="val">一紅一不成立</span>
       <span class="note">宣布加碼 capex 後股價是否反跌（市場開始不買單）→ 反跌=red</span>
     </div>
     
     <div class="sig">
-      <span class="dot" style="background:var(--gray)"></span>
+      <span class="dot" style="background:var(--green)"></span>
       <span class="lbl">GOOG/AMZN 雲端成長率</span>
-      <span class="val">待季更</span>
+      <span class="val">Google Cloud +103%／AWS +39%</span>
       <span class="note">雲端成長率是否熄火（變現分化錨，熄火=全面破裂風險升）→ 明顯減速=red</span>
     </div>
     
@@ -251,8 +251,8 @@
   <script>
     new Chart(document.getElementById('hist'), {
       type:'line',
-      data:{ labels:["09-12", "09-15", "09-16", "09-17", "09-18", "09-21", "09-22", "09-23", "09-25", "09-29", "09-30", "10-01", "10-02", "10-05", "10-06", "10-07", "10-08", "10-12", "10-14", "10-15", "10-18", "10-19", "10-20", "10-21", "10-22", "10-23", "10-26", "10-27", "10-28", "10-29", "10-30", "11-01", "11-02", "11-03", "11-04", "11-05", "11-06", "11-09", "11-10", "11-11", "11-12", "11-13", "11-16", "11-17", "11-18", "11-19", "11-20", "11-23", "11-24", "11-25", "11-26", "11-27"],
-             datasets:[{ label:'泡沫壓力分數', data:[47.0, 53.0, 53.0, 47.0, 56.0, 56.0, 56.0, 56.0, 56.0, 56.0, 56.0, 56.0, 62.0, 62.0, 62.0, 62.0, 62.0, 65.0, 71.0, 65.0, 65.0, 60.0, 60.0, 60.0, 60.0, 60.0, 72.0, 72.0, 78.0, 58.0, 58.0, 72.0, 78.0, 83.0, 78.0, 78.0, 75.0, 75.0, 75.0, 69.0, 67.0, 69.0, 68.0, 68.0, 68.0, 75.0, 75.0, 75.0, 73.0, 73.0, 73.0, 81.0],
+      data:{ labels:["09-16", "09-17", "09-18", "09-21", "09-22", "09-23", "09-25", "09-29", "09-30", "10-01", "10-02", "10-05", "10-06", "10-07", "10-08", "10-12", "10-14", "10-15", "10-18", "10-19", "10-20", "10-21", "10-22", "10-23", "10-26", "10-27", "10-28", "10-29", "10-30", "11-01", "11-02", "11-03", "11-04", "11-05", "11-06", "11-09", "11-10", "11-11", "11-12", "11-13", "11-16", "11-17", "11-18", "11-19", "11-20", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-30"],
+             datasets:[{ label:'泡沫壓力分數', data:[53.0, 47.0, 56.0, 56.0, 56.0, 56.0, 56.0, 56.0, 56.0, 56.0, 62.0, 62.0, 62.0, 62.0, 62.0, 65.0, 71.0, 65.0, 65.0, 60.0, 60.0, 60.0, 60.0, 60.0, 72.0, 72.0, 78.0, 58.0, 58.0, 72.0, 78.0, 83.0, 78.0, 78.0, 75.0, 75.0, 75.0, 69.0, 67.0, 69.0, 68.0, 68.0, 68.0, 75.0, 75.0, 75.0, 73.0, 73.0, 73.0, 81.0, 73.0, 80.0],
                          borderColor:'#c0392b', backgroundColor:'#c0392b33',
                          fill:true, tension:0.25, pointRadius:2 }] },
       options:{ scales:{ y:{ min:0, max:100, ticks:{ color:'#8a94a0' }, grid:{ color:'#232c37' } },
