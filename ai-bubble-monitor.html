@@ -55,7 +55,7 @@
 <body>
 <div class="wrap">
   <h1>AI 泡沫壓力監控儀表板</h1>
-  <div class="sub">更新時間：2026-12-18 22:21　·　資料源：FRED / multpl / yfinance（免金鑰）</div>
+  <div class="sub">更新時間：2026-12-20 00:30　·　資料源：FRED / multpl / yfinance（免金鑰）</div>
 
   <div class="guide">
     <h3>這張表在看什麼？怎麼讀？</h3>
@@ -121,14 +121,14 @@
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">Shiller CAPE</span>
-      <span class="val">37.2</span>
+      <span class="val">37.8</span>
       <span class="note">>35 極端偏貴（席勒官方檔換算）</span>
     </div>
     
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">Excess CAPE Yield</span>
-      <span class="val">-0.13%</span>
+      <span class="val">-0.21%</span>
       <span class="note"><1.35 股債相對估值警戒</span>
     </div>
     
@@ -147,15 +147,15 @@
     <div class="sig">
       <span class="dot" style="background:var(--yellow)"></span>
       <span class="lbl">投資級利差 (IG OAS)</span>
-      <span class="val">1.03%</span>
-      <span class="note">3M 走闊 +0.26%</span>
+      <span class="val">0.99%</span>
+      <span class="note">3M 走闊 +0.22%</span>
     </div>
     
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">高收益利差 (HY OAS)</span>
-      <span class="val">3.89%</span>
-      <span class="note">3M 走闊 +1.23%（信用裂縫）</span>
+      <span class="val">3.71%</span>
+      <span class="note">3M 走闊 +1.03%（信用裂縫）</span>
     </div>
     
   </div>
@@ -180,7 +180,7 @@
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">逆回購 RRP 水位</span>
-      <span class="val">$20B</span>
+      <span class="val">$0B</span>
       <span class="note">水位偏低，流動性緩衝將盡</span>
     </div>
     
@@ -199,22 +199,22 @@
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">QQQ 那斯達克100</span>
-      <span class="val">667.4</span>
-      <span class="note">667.4 跌破年線 686.0</span>
+      <span class="val">677.9</span>
+      <span class="note">677.9 跌破年線 686.4</span>
     </div>
     
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">NVDA 輝達</span>
-      <span class="val">137.8</span>
-      <span class="note">137.8 跌破年線 198.6</span>
+      <span class="val">141.2</span>
+      <span class="note">141.2 跌破年線 198.4</span>
     </div>
     
     <div class="sig">
       <span class="dot" style="background:var(--red)"></span>
       <span class="lbl">TSM 台積電ADR</span>
-      <span class="val">357.1</span>
-      <span class="note">357.1 跌破年線 399.6</span>
+      <span class="val">355.1</span>
+      <span class="note">355.1 跌破年線 399.6</span>
     </div>
     
   </div>
@@ -253,8 +253,8 @@
   <script>
     new Chart(document.getElementById('hist'), {
       type:'line',
-      data:{ labels:["10-07", "10-08", "10-12", "10-14", "10-15", "10-18", "10-19", "10-20", "10-21", "10-22", "10-23", "10-26", "10-27", "10-28", "10-29", "10-30", "11-01", "11-02", "11-03", "11-04", "11-05", "11-06", "11-09", "11-10", "11-11", "11-12", "11-13", "11-16", "11-17", "11-18", "11-19", "11-20", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-30", "12-02", "12-03", "12-04", "12-07", "12-08", "12-09", "12-10", "12-11", "12-14", "12-15", "12-16", "12-17", "12-18"],
-             datasets:[{ label:'泡沫壓力分數', data:[62.0, 62.0, 65.0, 71.0, 65.0, 65.0, 60.0, 60.0, 60.0, 60.0, 60.0, 72.0, 72.0, 78.0, 58.0, 58.0, 72.0, 78.0, 83.0, 78.0, 78.0, 75.0, 75.0, 75.0, 69.0, 67.0, 69.0, 68.0, 68.0, 68.0, 75.0, 75.0, 75.0, 82.0, 82.0, 82.0, 88.0, 81.0, 86.0, 80.0, 80.0, 70.0, 70.0, 70.0, 70.0, 70.0, 86.0, 86.0, 86.0, 86.0, 86.0, 86.0],
+      data:{ labels:["10-08", "10-12", "10-14", "10-15", "10-18", "10-19", "10-20", "10-21", "10-22", "10-23", "10-26", "10-27", "10-28", "10-29", "10-30", "11-01", "11-02", "11-03", "11-04", "11-05", "11-06", "11-09", "11-10", "11-11", "11-12", "11-13", "11-16", "11-17", "11-18", "11-19", "11-20", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-30", "12-02", "12-03", "12-04", "12-07", "12-08", "12-09", "12-10", "12-11", "12-14", "12-15", "12-16", "12-17", "12-18", "12-20"],
+             datasets:[{ label:'泡沫壓力分數', data:[62.0, 65.0, 71.0, 65.0, 65.0, 60.0, 60.0, 60.0, 60.0, 60.0, 72.0, 72.0, 78.0, 58.0, 58.0, 72.0, 78.0, 83.0, 78.0, 78.0, 75.0, 75.0, 75.0, 69.0, 67.0, 69.0, 68.0, 68.0, 68.0, 75.0, 75.0, 75.0, 82.0, 82.0, 82.0, 88.0, 81.0, 86.0, 80.0, 80.0, 70.0, 70.0, 70.0, 70.0, 70.0, 86.0, 86.0, 86.0, 86.0, 86.0, 86.0, 86.0],
                          borderColor:'#c0392b', backgroundColor:'#c0392b33',
                          fill:true, tension:0.25, pointRadius:2 }] },
       options:{ scales:{ y:{ min:0, max:100, ticks:{ color:'#8a94a0' }, grid:{ color:'#232c37' } },
